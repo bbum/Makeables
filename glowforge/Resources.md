@@ -37,6 +37,7 @@ Some sites have a mix of licenses.
 | [SVG Repo](https://www.svgrepo.com) | Varies | Huge collection of mostly entirely free SVG files.  Mostly icon sort of things. |
 | [Makercase](https://www.makercase.com/#/) | Free | Generates various sorts of boxes (and 3D printed marble runs).  Basic, but useful. |
 | [Boxes.py](https://www.festi.info/boxes.py/index.html) | Free | *Incredible* assortment of various box, tray, drawer, and other generators.   Lots of knobs available to control exactly what is generated.  |
+| [Laser Maker](https://tibbixel.com/laser-maker/) | Varies | Generates boxes, stands, signs, coasters and more, with a 3D preview.  Most designs are free, some need a paid membership. |
 | [Elliptical Box Maker](https://github.com/BvdP/elliptical-box-maker) | Free | Makes elliptcial boxes.  Inkscape extension. |
 | [Vector Ruler Generator](http://robbbb.github.io/VectorRuler/) | Free | Generates SVG rulers! |
 | [Tabbed Box Maker](https://github.com/paulh-rnd/TabbedBoxMaker) | Free | Inkscape plugin for creating tabbed boxes. |
